@@ -1,0 +1,13 @@
+node_modules/
+web/node_modules/
+web/dist/
+*.log
+.DS_Store
+.env
+.env.*
+*.local
+
+# Internal planning docs — not for candidates
+CAPSTONE_PLAN.md
+capstone_ideas.md
+excalidraw.log
